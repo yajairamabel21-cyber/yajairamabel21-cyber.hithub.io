@@ -1,0 +1,163 @@
+{
+    "categorias": [
+        "Todos",
+        "Noticias",
+        "Música",
+        "Películas",
+        "Educación",
+        "Ciencia",
+        "Entretenimiento",
+        "Historia"
+    ],
+    "videos": [
+        {
+            "id": "bn-1",
+            "titulo": "BN Periodismo",
+            "canal": "BN Periodismo",
+            "portada": "Clon-youtube/canal/bn periodismo/portada-1.png",
+            "logo": "Clon-youtube/canal/bn periodismo/logo.png",
+            "video": "",
+            "duracion": "12:35",
+            "vistas": "120 mil vistas",
+            "fecha": "hace 2 días",
+            "categorias": [
+                "Noticias"
+            ]
+        },
+        {
+            "id": "charles-1",
+            "titulo": "Charles - contenido destacado",
+            "canal": "Charles",
+            "portada": "Clon-youtube/canal/charles/portada-1.png",
+            "logo": "Clon-youtube/canal/charles/logo.png",
+            "video": "",
+            "duracion": "08:42",
+            "vistas": "84 mil vistas",
+            "fecha": "hace 3 días",
+            "categorias": [
+                "Entretenimiento"
+            ]
+        },
+        {
+            "id": "comentando-1",
+            "titulo": "Comentando películas",
+            "canal": "Comentando Películas",
+            "portada": "Clon-youtube/canal/comentando peliculas/portada-1.png",
+            "logo": "Clon-youtube/canal/comentando peliculas/logo.png",
+            "video": "",
+            "duracion": "15:20",
+            "vistas": "56 mil vistas",
+            "fecha": "hace 1 semana",
+            "categorias": [
+                "Películas",
+                "Entretenimiento"
+            ]
+        },
+        {
+            "id": "dw-1",
+            "titulo": "DW - Actualidad internacional",
+            "canal": "DW",
+            "portada": "Clon-youtube/canal/dw/portada-1.png",
+            "logo": "Clon-youtube/canal/dw/logo.png",
+            "video": "",
+            "duracion": "10:14",
+            "vistas": "210 mil vistas",
+            "fecha": "hace 1 día",
+            "categorias": [
+                "Noticias"
+            ]
+        },
+        {
+            "id": "dw-2",
+            "titulo": "DW - Video destacado",
+            "canal": "DW",
+            "portada": "Clon-youtube/canal/dw/portada-2.png",
+            "logo": "Clon-youtube/canal/dw/logo.png",
+            "video": "Clon-youtube/canal/dw/portada-2-video.mp4",
+            "duracion": "09:48",
+            "vistas": "98 mil vistas",
+            "fecha": "hace 4 días",
+            "categorias": [
+                "Noticias",
+                "Historia"
+            ]
+        },
+        {
+            "id": "enchufe-1",
+            "titulo": "Enchufe TV",
+            "canal": "Enchufe TV",
+            "portada": "Clon-youtube/canal/enchufe tv/portada-1.png",
+            "logo": "Clon-youtube/canal/enchufe tv/logo.png",
+            "video": "Clon-youtube/canal/Grabación 2026-08-19 174519.mp4",
+            "duracion": "06:31",
+            "vistas": "1.2 M de vistas",
+            "fecha": "hace 5 días",
+            "categorias": [
+                "Entretenimiento"
+            ]
+        },
+        {
+            "id": "historia-1",
+            "titulo": "Historia y geopolítica",
+            "canal": "Historia Geopolítica",
+            "portada": "Clon-youtube/canal/historia geopolitica/portada-1.png",
+            "logo": "Clon-youtube/canal/historia geopolitica/logo.png",
+            "video": "",
+            "duracion": "18:27",
+            "vistas": "74 mil vistas",
+            "fecha": "hace 1 semana",
+            "categorias": [
+                "Historia",
+                "Educación"
+            ]
+        },
+        {
+            "id": "moviegasm-1",
+            "titulo": "Moviegasm - película y análisis",
+            "canal": "Moviegasm",
+            "portada": "Clon-youtube/canal/moviegasm/portada-1.png",
+            "logo": "Clon-youtube/canal/moviegasm/logo.png",
+            "video": "Clon-youtube/canal/moviegasm/portada-1-video.mp4",
+            "duracion": "11:09",
+            "vistas": "330 mil vistas",
+            "fecha": "hace 6 días",
+            "categorias": [
+                "Películas"
+            ]
+        },
+        {
+            "id": "veritasium-1",
+            "titulo": "Veritasium - ciencia explicada",
+            "canal": "Veritasium",
+            "portada": "Clon-youtube/canal/veritasium/portada-1.png",
+            "logo": "Clon-youtube/canal/veritasium/logo.png",
+            "video": "",
+            "duracion": "14:05",
+            "vistas": "520 mil vistas",
+            "fecha": "hace 3 días",
+            "categorias": [
+                "Ciencia",
+                "Educación"
+            ]
+        }
+    ],
+    "shorts": [
+        {
+            "id": "charles-short-1",
+            "titulo": "Charles - Short",
+            "video": "Clon-youtube/canal/charles/short-1.mp4",
+            "portada": "Clon-youtube/canal/charles/portada-1.png",
+            "vistas": "45 mil vistas"
+        },
+        {
+            "id": "dw-short-1",
+            "titulo": "DW - Short",
+            "video": "Clon-youtube/canal/dw/short-1.mp4",
+            "portada": "Clon-youtube/canal/dw/portada-2.png",
+            "vistas": "72 mil vistas"
+        }
+    ],
+    "recursos": {
+        "shortIcon": "Clon-youtube/img/short.png"
+    }
+}

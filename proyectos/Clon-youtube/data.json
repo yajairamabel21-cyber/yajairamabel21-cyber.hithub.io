@@ -1,0 +1,39 @@
+{
+  "categorias": ["Todos", "Música", "Noticias", "Videojuegos", "Ciencia", "Películas", "En directo", "Mixes"],
+  "canales": [
+    {"id": "bn", "nombre": "BN Periodismo", "logo": "canal/bn periodismo/logo.png", "nuevo": true},
+    {"id": "charles", "nombre": "Charles", "logo": "canal/charles/logo.png"},
+    {"id": "comentando", "nombre": "Comentando Películas", "logo": "canal/comentando peliculas/logo.png"},
+    {"id": "dw", "nombre": "DW Español", "logo": "canal/dw/logo.png"},
+    {"id": "enchufe", "nombre": "Enchufe TV", "logo": "canal/enchufe tv/logo.png"},
+    {"id": "historia", "nombre": "Historia Geopolítica", "logo": "canal/historia geopolitica/logo.png"},
+    {"id": "moviegasm", "nombre": "Moviegasm", "logo": "canal/moviegasm/logo.png"},
+    {"id": "veritasium", "nombre": "Veritasium", "logo": "canal/veritasium/logo.png"}
+  ],
+  "destacado": {
+    "canalId": "veritasium",
+    "titulo": "La ciencia detrás de las preguntas que nos hacemos todos los días",
+    "descripcion": "Ideas fascinantes, experimentos y explicaciones que convierten la curiosidad en una nueva forma de mirar el mundo.",
+    "imagen": "canal/veritasium/portada-1.png",
+    "vistas": "1,2 M de visualizaciones",
+    "fecha": "hace 3 días"
+  },
+  "videos": [
+    {"canalId": "bn", "categoria": "Noticias", "titulo": "Las noticias más importantes de Ecuador y el mundo", "imagen": "canal/bn periodismo/portada-1.png", "duracion": "12:08", "vistas": "84 mil visualizaciones", "fecha": "hace 5 horas"},
+    {"canalId": "charles", "categoria": "Música", "titulo": "Una conversación que no sabías que necesitabas escuchar", "imagen": "canal/charles/portada-1.png", "duracion": "28:41", "vistas": "31 mil visualizaciones", "fecha": "hace 1 día"},
+    {"canalId": "comentando", "categoria": "Películas", "titulo": "La película que cambió para siempre el cine moderno", "imagen": "canal/comentando peliculas/portada-1.png", "duracion": "19:22", "vistas": "142 mil visualizaciones", "fecha": "hace 2 días"},
+    {"canalId": "dw", "categoria": "Noticias", "titulo": "El mundo en 10 minutos: claves para entender la actualidad", "imagen": "canal/dw/portada-1.png", "duracion": "10:15", "vistas": "206 mil visualizaciones", "fecha": "hace 6 horas"},
+    {"canalId": "enchufe", "categoria": "Mixes", "titulo": "Cuando intentas ahorrar y llega fin de mes | EnchufeTV", "imagen": "canal/enchufe tv/portada-1.png", "duracion": "7:06", "vistas": "3,4 M de visualizaciones", "fecha": "hace 4 días"},
+    {"canalId": "historia", "categoria": "Ciencia", "titulo": "Por qué los mapas también cuentan historias de poder", "imagen": "canal/historia geopolitica/portada-1.png", "duracion": "22:18", "vistas": "76 mil visualizaciones", "fecha": "hace 1 semana"},
+    {"canalId": "moviegasm", "categoria": "Películas", "titulo": "Detalles ocultos que hacen brillante a esta escena", "imagen": "canal/moviegasm/portada-1.png", "duracion": "14:03", "vistas": "93 mil visualizaciones", "fecha": "hace 3 días"},
+    {"canalId": "veritasium", "categoria": "Ciencia", "titulo": "El experimento más extraño que explica cómo funciona la luz", "imagen": "canal/veritasium/portada-1.png", "duracion": "16:52", "vistas": "2,1 M de visualizaciones", "fecha": "hace 5 días"}
+  ],
+  "shorts": [
+    {"titulo": "La pregunta que divide a internet", "imagen": "img/short.png", "vistas": "2,4 M"},
+    {"titulo": "Un dato que parece imposible", "imagen": "img/short.png", "vistas": "890 mil"},
+    {"titulo": "El final que nadie esperaba", "imagen": "img/short.png", "vistas": "1,1 M"},
+    {"titulo": "Así se ve una ciudad desde arriba", "imagen": "img/short.png", "vistas": "604 mil"},
+    {"titulo": "30 segundos de historia", "imagen": "img/short.png", "vistas": "3,2 M"},
+    {"titulo": "¿Mito o realidad?", "imagen": "img/short.png", "vistas": "742 mil"}
+  ]
+}

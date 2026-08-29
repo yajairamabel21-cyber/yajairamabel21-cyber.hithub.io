@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clon de YouTube</title>
+    <style>
+        :root { color-scheme: dark; font-family: Arial, sans-serif; }
+        * { box-sizing: border-box; }
+        body { margin: 0; background: #0f0f0f; color: #f1f1f1; }
+        header { display: flex; align-items: center; justify-content: space-between; padding: 16px 6%; border-bottom: 1px solid #2a2a2a; }
+        .brand { color: #ff0033; font-size: 1.35rem; font-weight: 800; }
+        main { width: min(1100px, 88%); margin: 0 auto; padding: 48px 0; }
+        h1 { margin-bottom: 10px; font-size: clamp(2rem, 5vw, 3.5rem); }
+        .intro { color: #aaa; margin-bottom: 32px; }
+        .channels { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+        .channel { display: block; padding: 22px; border: 1px solid #303030; border-radius: 12px; background: #181818; color: inherit; text-decoration: none; transition: border-color .2s, transform .2s; }
+        .channel:hover { border-color: #ff0033; transform: translateY(-3px); }
+        .channel strong { display: block; margin-bottom: 8px; }
+        .channel span { color: #aaa; font-size: .9rem; }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="brand">YouTube</div>
+        <span>Clon experimental</span>
+    </header>
+    <main>
+        <h1>Explora tus canales</h1>
+        <p class="intro">Punto de entrada del clon de YouTube dentro del portafolio.</p>
+        <section class="channels" aria-label="Canales disponibles">
+            <a class="channel" href="canal/bn%20periodismo/"><strong>BN Periodismo</strong><span>Noticias y actualidad</span></a>
+            <a class="channel" href="canal/charles/"><strong>Charles</strong><span>Contenido destacado</span></a>
+            <a class="channel" href="canal/comentando%20peliculas/"><strong>Comentando Películas</strong><span>Cine y reseñas</span></a>
+            <a class="channel" href="canal/dw/"><strong>DW</strong><span>Información internacional</span></a>
+            <a class="channel" href="canal/enchufe%20tv/"><strong>Enchufe TV</strong><span>Humor y entretenimiento</span></a>
+            <a class="channel" href="canal/historia%20geopolitica/"><strong>Historia Geopolítica</strong><span>Contexto y análisis</span></a>
+            <a class="channel" href="canal/moviegasm/"><strong>Moviegasm</strong><span>Películas y cultura pop</span></a>
+            <a class="channel" href="canal/veritasium/"><strong>Veritasium</strong><span>Ciencia y curiosidad</span></a>
+        </section>
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,31 @@
+{
+  "proyectos": [
+    {"id":"01","categoria":"Frontend","nombre":"Clon T","descripcion":"Interfaz móvil inspirada en una aplicación de servicios, con banners, consumo y navegación adaptable.","imagen":"IMG/clon-t.webp","href":"../Clon%20T/index.html","tags":["HTML","CSS","JavaScript"]},
+    {"id":"02","categoria":"Frontend","nombre":"Clon YouTube","descripcion":"Experiencia audiovisual responsive con categorías, canales, videos, shorts y contenido dinámico.","imagen":"IMG/clon-youtube.webp","href":"../Clon-youtube/index.html","tags":["HTML","CSS","JavaScript","JSON"]},
+    {"id":"03","categoria":"Productividad","nombre":"Brújula","descripcion":"Organizador de tareas basado en Kanban + Scrum, con filtros, prioridades, persistencia local e importación de datos.","imagen":"IMG/brujula.webp","href":"../Organizador%20tareas/index.html","tags":["JavaScript","LocalStorage","Kanban"]},
+    {"id":"04","categoria":"Frontend","nombre":"Clon WhatsApp","descripcion":"Interfaz de chats móvil con búsqueda, filtros, estados, navegación inferior y elementos interactivos.","imagen":"IMG/clon-whatsapp.webp","href":"../WhatsApp/index.html","tags":["HTML","CSS","JavaScript"]}
+  ],
+  "habilidades": [
+    {"numero":"01","titulo":"Desarrollo web","texto":"Interfaces responsive y componentes interactivos con HTML, CSS y JavaScript.","tags":["HTML5","CSS3","JavaScript","Responsive"]},
+    {"numero":"02","titulo":"Electrónica","texto":"Diseño y análisis de circuitos, sensores, actuadores y sistemas electrónicos.","tags":["Circuitos","Sensores","Proteus","PCB"]},
+    {"numero":"03","titulo":"Sistemas embebidos","texto":"Prototipos con microcontroladores y adquisición de datos para automatización.","tags":["ESP32","Arduino","I2C","SPI"]},
+    {"numero":"04","titulo":"Análisis y automatización","texto":"Programación, control, procesamiento de datos y documentación técnica.","tags":["MATLAB","Control","Datos","Documentación"]}
+  ],
+  "flipbook": [
+    {"numero":"01","kicker":"El comienzo","titulo":"La curiosidad como brújula","texto":"Cada proyecto parte de una pregunta. Investigar, probar y observar me ayuda a encontrar una dirección antes de escribir código."},
+    {"numero":"02","kicker":"La base","titulo":"Entender antes de construir","texto":"Los fundamentos de electrónica, programación y sistemas son la base para tomar mejores decisiones durante un proyecto."},
+    {"numero":"03","kicker":"La herramienta","titulo":"Código con intención","texto":"HTML, CSS y JavaScript me permiten convertir una idea en una interfaz clara, mientras que los microcontroladores conectan el software con el mundo físico."},
+    {"numero":"04","kicker":"La práctica","titulo":"Probar también es diseñar","texto":"Medir, detectar errores y repetir forma parte del desarrollo. Un prototipo mejora cuando cada prueba deja un aprendizaje."},
+    {"numero":"05","kicker":"La organización","titulo":"Documentar para avanzar","texto":"Ordenar archivos, datos, componentes y decisiones hace que los proyectos sean más fáciles de mantener y mejorar."},
+    {"numero":"06","kicker":"El siguiente paso","titulo":"Seguir construyendo","texto":"Este portafolio representa una etapa del camino. El objetivo es seguir convirtiendo conocimientos en proyectos cada vez más completos."}
+  ],
+  "certificados": [
+    {"nombre":"Añade aquí tu certificación","institucion":"Curso, plataforma o institución","anio":"2026","placeholder":true},
+    {"nombre":"Añade aquí tu certificación","institucion":"Curso, plataforma o institución","anio":"2026","placeholder":true}
+  ],
+  "redes": [
+    {"nombre":"GitHub","url":"https://github.com/","icono":"github"},
+    {"nombre":"LinkedIn","url":"https://www.linkedin.com/","icono":"linkedin"},
+    {"nombre":"Instagram","url":"https://www.instagram.com/","icono":"instagram"}
+  ]
+}

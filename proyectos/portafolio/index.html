@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio de Yajaira Mora — Electrónica, Automatización y Desarrollo Web.">
+    <meta name="theme-color" content="#10252c">
+    <title>Yajaira Mora | Electrónica, Automatización y Web</title>
+    <link rel="stylesheet" href="styles.css?v=2026.08.28">
+    <link rel="stylesheet" href="profile.css?v=2026.08.28">
+</head>
+<body class="dark-mode">
+    <div class="theme-transition" id="themeTransition" aria-hidden="true"></div>
+
+    <header class="topbar">
+        <a class="brand" href="#inicio" aria-label="Ir al inicio">
+            <span class="brand-mark">YM</span><span>Yajaira Mora</span>
+        </a>
+        <nav class="main-nav" aria-label="Navegación principal">
+            <a href="#inicio">Inicio</a>
+            <a href="#sobre-mi">Sobre mí</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#certificados">Certificados</a>
+        </nav>
+        <a class="nav-contact" href="#redes-sociales">Contacto ↗</a>
+        <button class="theme-button" id="themeButton" type="button" aria-label="Activar modo claro" title="Activar modo claro">
+            <span class="moon-icon" aria-hidden="true">☾</span><span class="sun-icon" aria-hidden="true">☀</span>
+        </button>
+    </header>
+
+    <main>
+        <section class="page hero" id="inicio" aria-labelledby="heroTitle">
+            <div class="profile-panel">
+                <div class="profile-image-wrap" id="profileImage">
+                    <div class="profile-coin">
+                        <img class="profile-photo profile-photo-main" src="../../foto.webp?v=2026.08.28" alt="Foto de perfil de Yajaira Mora" decoding="async">
+                        <img class="profile-photo profile-photo-informal" src="../../foto-informal.webp?v=2026.08.28" alt="Foto informal de Yajaira Mora" decoding="async">
+                    </div>
+                </div>
+                <p class="eyebrow">Electrónica · Automatización · Web</p>
+                <h1 id="heroTitle">Yajaira<br><em>Mora.</em></h1>
+                <p class="profile-role">Estudiante de Electrónica y Automatización · Ecuador</p>
+                <div class="hero-status"><span></span> Disponible para aprender, crear y colaborar</div>
+            </div>
+
+            <div class="about-panel" id="sobre-mi">
+                <p class="eyebrow">Sobre mí</p>
+                <h2>Hardware, código y diseño para convertir ideas en soluciones.</h2>
+                <p>Me interesa crear proyectos donde la electrónica y el software trabajen juntos: automatización, sistemas embebidos, análisis de datos y experiencias web claras y funcionales.</p>
+                <div class="hero-actions">
+                    <a class="button-primary" href="#proyectos">Ver proyectos <span>↘</span></a>
+                    <a class="button-secondary" href="#habilidades">Conocer habilidades</a>
+                </div>
+                <div class="hero-metrics" aria-label="Resumen del portafolio">
+                    <div><strong>04</strong><span>proyectos web</span></div>
+                    <div><strong>03+</strong><span>áreas técnicas</span></div>
+                    <div><strong>01</strong><span>portafolio en evolución</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="page portfolio-section" id="proyectos" aria-labelledby="projectsTitle">
+            <div class="intro">
+                <div><p class="eyebrow">Trabajo seleccionado</p><h2 id="projectsTitle">Proyectos que<br><em>muestran proceso.</em></h2></div>
+                <p>No solo importa el resultado: también la estructura, la interacción, la organización del código y las decisiones detrás de cada proyecto.</p>
+            </div>
+
+            <section class="slider-container" id="sliderContainer" aria-label="Proyectos destacados">
+                <div class="slider-track" id="sliderTrack"></div>
+                <button class="nav-btn prev-btn" id="prevBtn" type="button" aria-label="Proyecto anterior">‹</button>
+                <button class="nav-btn next-btn" id="nextBtn" type="button" aria-label="Proyecto siguiente">›</button>
+                <div class="dots-container" id="dotsContainer" aria-label="Seleccionar proyecto"></div>
+            </section>
+
+            <div class="section-heading">
+                <div><p class="eyebrow">Exploraciones recientes</p><h3>Proyectos</h3></div>
+                <span id="projectCountLabel">04 proyectos</span>
+            </div>
+            <div class="project-filters" id="projectFilters" aria-label="Filtrar proyectos"></div>
+            <div class="project-grid" id="projectGrid"></div>
+        </section>
+
+        <section class="page skills-section" id="habilidades" aria-labelledby="skillsTitle">
+            <div class="section-intro"><p class="eyebrow">Lo que estoy construyendo</p><h2 id="skillsTitle">Tecnología con<br><em>propósito.</em></h2><p>Una combinación de fundamentos de electrónica, programación y desarrollo de interfaces para resolver problemas de forma práctica.</p></div>
+            <div class="skills-grid" id="skillsGrid"></div>
+        </section>
+
+        <section class="page process-section" aria-labelledby="processTitle">
+            <div class="process-copy"><p class="eyebrow">Mi forma de trabajar</p><h2 id="processTitle">De la idea al<br><em>prototipo.</em></h2><p>Me gusta avanzar por etapas: entender el problema, diseñar una solución, probarla y documentar lo aprendido.</p></div>
+            <div class="process-list">
+                <article><span>01</span><div><h3>Entender</h3><p>Definir el objetivo, los requisitos y las restricciones antes de construir.</p></div></article>
+                <article><span>02</span><div><h3>Diseñar</h3><p>Organizar la arquitectura, los datos, la interfaz y los componentes.</p></div></article>
+                <article><span>03</span><div><h3>Probar</h3><p>Medir, detectar errores, iterar y buscar una solución más estable.</p></div></article>
+                <article><span>04</span><div><h3>Documentar</h3><p>Dejar claro qué se hizo, cómo funciona y qué puede mejorarse.</p></div></article>
+            </div>
+        </section>
+
+        <section class="page flipbook-section" id="flipbook" aria-labelledby="flipbookTitle">
+            <div class="flipbook-heading"><div><p class="eyebrow">Cuaderno de proceso</p><h2 id="flipbookTitle">Notas de mi<br><em>camino técnico.</em></h2></div><p>Ideas, aprendizajes y principios que acompañan mis proyectos.</p></div>
+            <div class="flipbook" id="flipbookBook" aria-label="Cuaderno interactivo">
+                <div class="book-spine" aria-hidden="true"></div>
+                <div class="book-page book-page-left" id="flipbookLeft"></div>
+                <div class="book-page book-page-right" id="flipbookRight"></div>
+                <div class="book-page book-page-turn" id="flipbookTurn" aria-hidden="true"></div>
+            </div>
+            <div class="flipbook-controls"><button class="flipbook-button" id="flipbookPrev" type="button" aria-label="Página anterior">←</button><span id="flipbookCounter">01 / 06</span><button class="flipbook-button" id="flipbookNext" type="button" aria-label="Página siguiente">→</button></div>
+        </section>
+
+        <section class="page certificates-section" id="certificados" aria-labelledby="certificatesTitle">
+            <div class="section-intro compact"><p class="eyebrow">Formación continua</p><h2 id="certificatesTitle">Certificados</h2><p>Espacio para mostrar cursos, certificaciones y formación complementaria.</p></div>
+            <div class="certificate-grid" id="certificateGrid"></div>
+        </section>
+    </main>
+
+    <footer class="footer page" id="redes-sociales">
+        <div><p class="eyebrow">Hablemos</p><h2>¿Tienes una idea?<br><em>Construyámosla.</em></h2><p class="footer-copy">Puedes encontrarme en mis redes y conocer más sobre mis proyectos.</p></div>
+        <div class="social-links" id="socialLinks" aria-label="Redes sociales"></div>
+        <p class="copyright">© 2026 Yajaira Mora · Portafolio personal</p>
+    </footer>
+
+    <script src="script.js?v=2026.08.28" defer></script>
+</body>
+</html>

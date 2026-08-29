@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <title>YouTube | Explorar</title>
+    <link rel="stylesheet" href="styles.css?v=2026.08.26">
+    <link rel="stylesheet" href="media.css?v=2026.08.26">
+</head>
+<body>
+    <div class="app-shell">
+        <header class="topbar">
+            <button class="icon-button menu-button" id="menuButton" aria-label="Abrir menú"><span class="menu-icon">☰</span></button>
+            <a class="brand" href="#inicio" aria-label="YouTube inicio"><span class="brand-mark">▶</span><strong>YouTube</strong></a>
+            <form class="search-form" id="searchForm" role="search">
+                <input id="searchInput" type="search" placeholder="Buscar" aria-label="Buscar videos">
+                <button class="search-button" type="submit" aria-label="Buscar">⌕</button>
+            </form>
+            <div class="top-actions">
+                <button class="icon-button" id="searchMobileButton" aria-label="Buscar">⌕</button>
+                <button class="icon-button" id="createButton" aria-label="Crear">＋</button>
+                <button class="icon-button" id="notificationsButton" aria-label="Notificaciones">♧</button>
+                <button class="avatar" aria-label="Cuenta de Mabel">M</button>
+            </div>
+        </header>
+
+        <div class="content-layout">
+            <aside class="sidebar" id="sidebar">
+                <nav aria-label="Navegación principal">
+                    <a class="nav-item active" href="#inicio" data-view="Inicio"><span>⌂</span> Inicio</a>
+                    <a class="nav-item" href="#shorts" data-view="Shorts"><span>▣</span> Shorts</a>
+                    <a class="nav-item" href="#suscripciones" data-view="Suscripciones"><span>▤</span> Suscripciones</a>
+                </nav>
+                <div class="nav-divider"></div>
+                <nav aria-label="Tu biblioteca">
+                    <p class="nav-heading">Tú <span>›</span></p>
+                    <a class="nav-item" href="#historial"><span>◷</span> Historial</a>
+                    <a class="nav-item" href="#listas"><span>≡</span> Listas de reproducción</a>
+                    <a class="nav-item" href="#videos"><span>▶</span> Tus videos</a>
+                    <a class="nav-item" href="#ver-mas"><span>⌄</span> Mostrar más</a>
+                </nav>
+                <div class="nav-divider"></div>
+                <div class="subscriptions">
+                    <p class="nav-heading">Suscripciones</p>
+                    <div id="channelNav"></div>
+                </div>
+                <div class="sidebar-footer">Acerca de &nbsp; Prensa &nbsp; Derechos<br>Contacto &nbsp; Creadores &nbsp; Publicidad<br><br>Condiciones &nbsp; Privacidad<br>© 2026 YouTube</div>
+            </aside>
+
+            <main class="main-content" id="mainContent">
+                <div class="category-row" id="categoryRow"></div>
+                <section class="featured-section" id="featuredSection" aria-label="Video destacado"></section>
+                <section class="feed-section" id="feedSection" aria-labelledby="feedTitle">
+                    <div class="section-heading"><h1 id="feedTitle">Recomendados</h1><button class="sort-button" id="sortButton">Más recientes ↕</button></div>
+                    <div class="video-grid" id="videoGrid"></div>
+                </section>
+                <section class="shorts-section" id="shortsSection" aria-labelledby="shortsTitle">
+                    <div class="section-heading"><h2 id="shortsTitle"><span class="shorts-symbol">▶</span> Shorts</h2><button class="close-shorts" id="closeShorts" aria-label="Ocultar Shorts">×</button></div>
+                    <div class="shorts-grid" id="shortsGrid"></div>
+                </section>
+            </main>
+        </div>
+    </div>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="script.js?v=2026.08.26" defer></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#14251f">
+    <title>Brújula | Organizador de proyectos</title>
+    <link rel="stylesheet" href="styles.css?v=2026.08.26">
+    <style>[hidden] { display: none !important; }</style>
+</head>
+<body>
+    <div class="app-shell">
+        <header class="topbar">
+            <a class="brand" href="../portafolio/" aria-label="Volver al portafolio"><span class="brand-mark">✦</span><span>brújula</span></a>
+            <div class="topbar-meta"><span class="status-dot"></span><span id="saveStatus">Guardado local</span></div>
+            <div class="topbar-actions">
+                <button class="button button-quiet" id="memoryButton" type="button">◴ <span>Memoria</span></button>
+                <button class="button button-primary" id="newTaskButton" type="button">＋ <span>Nueva tarea</span></button>
+            </div>
+        </header>
+
+        <main class="workspace">
+            <section class="hero">
+                <div>
+                    <p class="eyebrow">Panel personal · Kanban + Scrum</p>
+                    <h1>Que tus pendientes<br><em>encuentren dirección.</em></h1>
+                    <p class="hero-copy">Un espacio vivo para convertir tus ideas, prácticas y proyectos en avances visibles.</p>
+                </div>
+                <div class="sprint-card">
+                    <span class="sprint-label">Sprint actual</span>
+                    <strong id="sprintCount">0 tareas</strong>
+                    <div class="progress-track"><span id="sprintProgress"></span></div>
+                    <small id="sprintProgressLabel">0% completado</small>
+                </div>
+            </section>
+
+            <section class="toolbar" aria-label="Herramientas del tablero">
+                <div class="toolbar-group">
+                    <label class="search-field"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar tareas..." aria-label="Buscar tareas"></label>
+                    <select id="priorityFilter" aria-label="Filtrar por prioridad"><option value="all">Todas las prioridades</option><option value="high">Alta prioridad</option><option value="medium">Prioridad media</option><option value="low">Prioridad baja</option></select>
+                </div>
+                <div class="board-summary"><span id="taskCount">0 tareas</span><span class="summary-divider"></span><span id="pointsCount">0 pts</span></div>
+            </section>
+
+            <section class="board" id="board" aria-label="Tablero de tareas"></section>
+        </main>
+    </div>
+
+    <div class="modal-backdrop" id="taskModal" hidden>
+        <form class="modal" id="taskForm">
+            <div class="modal-heading"><div><p class="eyebrow">Organizar avance</p><h2 id="modalTitle">Nueva tarea</h2></div><button class="close-button" id="closeModal" type="button" aria-label="Cerrar">×</button></div>
+            <input id="taskId" type="hidden">
+            <label>Título<input id="taskTitle" required maxlength="100" placeholder="Ej. Preparar informe final"></label>
+            <label>Descripción<textarea id="taskDescription" rows="3" placeholder="¿Qué necesita ocurrir?"></textarea></label>
+            <div class="form-grid"><label>Prioridad<select id="taskPriority"><option value="high">Alta</option><option value="medium" selected>Media</option><option value="low">Baja</option></select></label><label>Esfuerzo (pts)<input id="taskPoints" type="number" min="1" max="21" value="3"></label></div>
+            <div class="form-grid"><label>Columna<select id="taskColumn"></select></label><label>Fecha límite<input id="taskDue" type="date"></label></div>
+            <div class="modal-actions"><button class="button button-danger" id="deleteTaskButton" type="button" hidden>Eliminar</button><button class="button button-quiet" id="cancelModal" type="button">Cancelar</button><button class="button button-primary" type="submit">Guardar tarea</button></div>
+        </form>
+    </div>
+
+    <aside class="memory-drawer" id="memoryDrawer" aria-label="Memoria del tablero" aria-hidden="true">
+        <div class="drawer-heading"><div><p class="eyebrow">Historial persistente</p><h2>Memoria</h2></div><button class="close-button" id="closeMemory" type="button" aria-label="Cerrar">×</button></div>
+        <p class="drawer-copy">Las tareas eliminadas quedan aquí para que puedas recuperarlas. Los cambios se guardan en este dispositivo.</p>
+        <div class="drawer-actions"><button class="button button-quiet" id="exportButton" type="button">↓ Exportar</button><button class="button button-quiet" id="importButton" type="button">↑ Importar</button><input id="importInput" type="file" accept="application/json" hidden></div>
+        <div id="archiveList" class="archive-list"></div>
+        <div class="activity-heading"><span>Actividad reciente</span><span id="activityCount">0</span></div><div id="activityList" class="activity-list"></div>
+    </aside>
+    <div class="drawer-scrim" id="drawerScrim" hidden></div>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="script.js?v=2026.08.26" defer></script>
+</body>
+</html>

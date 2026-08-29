@@ -1,0 +1,368 @@
+/* =========================================================
+   CLON YOUTUBE
+   SOLO MEDIA QUERIES / RESPONSIVE
+========================================================= */
+
+/* =========================================================
+   1024 PX
+========================================================= */
+
+@media (max-width: 1024px) {
+
+    :root {
+        --sidebar-width: 88px;
+    }
+
+    .sidebar {
+        padding: 12px 8px;
+    }
+
+    .side-item {
+        flex-direction: column;
+        justify-content: center;
+        gap: 4px;
+        padding: 8px 4px;
+        min-height: 66px;
+        text-align: center;
+        font-size: 11px;
+    }
+
+    .side-icon {
+        font-size: 20px;
+    }
+
+    .sidebar-title,
+    .sidebar-line {
+        display: none;
+    }
+
+    .content {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .video-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .shorts-grid {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+}
+
+
+/* =========================================================
+   768 PX
+========================================================= */
+
+@media (max-width: 768px) {
+
+    .topbar {
+        padding: 0 14px;
+        gap: 10px;
+    }
+
+    .youtube-logo {
+        font-size: 18px;
+    }
+
+    .youtube-play {
+        width: 25px;
+        height: 18px;
+    }
+
+    .search-area {
+        max-width: none;
+    }
+
+    .topbar-actions .icon-button:first-child {
+        display: none;
+    }
+
+    .sidebar {
+        display: none;
+    }
+
+    .layout {
+        display: block;
+    }
+
+    .content {
+        padding: 0 16px 30px;
+    }
+
+    .category-bar {
+        top: 64px;
+    }
+
+    .video-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 26px 14px;
+    }
+
+    .shorts-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .mobile-nav {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 120;
+        height: 60px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        background: white;
+        border-top: 1px solid var(--line);
+    }
+
+    .mobile-nav-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 3px;
+        color: #606060;
+    }
+
+    .mobile-nav-item span {
+        font-size: 20px;
+        line-height: 20px;
+    }
+
+    .mobile-nav-item small {
+        font-size: 10px;
+    }
+
+    .mobile-nav-item.active {
+        color: #111;
+        font-weight: 700;
+    }
+}
+
+
+/* =========================================================
+   425 PX
+========================================================= */
+
+@media (max-width: 425px) {
+
+    .topbar {
+        height: 56px;
+        padding: 0 10px;
+    }
+
+    .topbar-left {
+        gap: 7px;
+    }
+
+    .menu-button {
+        display: none;
+    }
+
+    .youtube-logo {
+        font-size: 17px;
+    }
+
+    .youtube-play {
+        width: 24px;
+        height: 17px;
+        border-radius: 5px;
+        font-size: 9px;
+    }
+
+    .search-area {
+        order: 3;
+        flex: 0 0 40px;
+    }
+
+    .search-box {
+        width: 40px;
+        border: 0;
+    }
+
+    .search-box input {
+        display: none;
+    }
+
+    .search-button {
+        width: 40px;
+        height: 40px;
+        border: 0;
+        background: transparent;
+    }
+
+    .mic-button {
+        display: none;
+    }
+
+    .topbar-actions {
+        margin-left: auto;
+    }
+
+    .topbar-actions .icon-button {
+        display: none;
+    }
+
+    .user-avatar {
+        width: 30px;
+        height: 30px;
+    }
+
+    .content {
+        padding: 0 10px 72px;
+    }
+
+    .category-bar {
+        min-height: 55px;
+        top: 56px;
+        gap: 7px;
+    }
+
+    .category {
+        padding: 7px 11px;
+        font-size: 11px;
+    }
+
+    .section-heading {
+        margin-top: 8px;
+        margin-bottom: 14px;
+    }
+
+    .section-heading h1 {
+        font-size: 17px;
+    }
+
+    .video-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .video-info {
+        grid-template-columns: 34px 1fr;
+        gap: 9px;
+    }
+
+    .channel-avatar {
+        width: 34px;
+        height: 34px;
+    }
+
+    .video-title {
+        font-size: 14px;
+    }
+
+    .shorts-section {
+        margin-top: 32px;
+        padding-top: 18px;
+    }
+
+    .shorts-title h2 {
+        font-size: 18px;
+    }
+
+    .shorts-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px 10px;
+    }
+}
+
+
+/* =========================================================
+   375 PX
+========================================================= */
+
+@media (max-width: 375px) {
+
+    .youtube-logo {
+        font-size: 16px;
+    }
+
+    .user-avatar {
+        width: 28px;
+        height: 28px;
+        font-size: 12px;
+    }
+
+    .content {
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
+    .category-bar {
+        gap: 6px;
+    }
+
+    .category {
+        padding: 6px 9px;
+        font-size: 10px;
+    }
+
+    .video-grid {
+        gap: 21px;
+    }
+
+    .shorts-grid {
+        gap: 12px 8px;
+    }
+
+    .short-title {
+        font-size: 12px;
+        line-height: 16px;
+    }
+
+    .short-views {
+        font-size: 10px;
+    }
+}
+
+
+/* =========================================================
+   320 PX
+========================================================= */
+
+@media (max-width: 320px) {
+
+    .topbar {
+        padding-left: 7px;
+        padding-right: 7px;
+    }
+
+    .youtube-logo {
+        font-size: 15px;
+    }
+
+    .youtube-play {
+        width: 22px;
+        height: 16px;
+    }
+
+    .content {
+        padding-left: 6px;
+        padding-right: 6px;
+    }
+
+    .category-bar {
+        min-height: 50px;
+    }
+
+    .category {
+        padding: 6px 8px;
+        font-size: 9px;
+    }
+
+    .video-title {
+        font-size: 13px;
+        line-height: 17px;
+    }
+
+    .channel-name,
+    .video-meta {
+        font-size: 10px;
+    }
+
+    .shorts-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}

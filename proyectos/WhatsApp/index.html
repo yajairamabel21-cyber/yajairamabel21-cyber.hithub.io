@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#08110f">
+    <title>WhatsApp | Chats</title>
+    <link rel="stylesheet" href="styles.css?v=2026.08.26">
+</head>
+<body>
+    <div class="phone-shell">
+        <header class="app-header">
+            <div class="header-topline"><a class="portfolio-link" href="../portafolio/" aria-label="Volver al portfolio">‹</a><div class="status-avatars" aria-label="Contactos recientes"><span class="status-avatar avatar-yajaira">YM</span><span class="status-avatar avatar-kevin">KP</span><span class="status-avatar avatar-edwin">ES</span></div><div class="toolbar"><button class="module-toggle" id="moduleToggle" type="button" aria-label="Activar vista modular" aria-pressed="false"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></button><button class="more-button" id="moreButton" type="button" aria-label="Más opciones">⋮</button></div></div>
+            <div class="search-box"><span class="search-icon" aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Preguntar a Meta AI o buscar" aria-label="Buscar chats"></div>
+            <div class="filter-row" id="filterRow" role="tablist" aria-label="Filtros de chats"><button class="filter-chip active" type="button" role="tab" aria-selected="true" data-filter="all">Todos</button><button class="filter-chip" type="button" role="tab" aria-selected="false" data-filter="unread">No leídos <b id="unreadCount">0</b></button><button class="filter-chip" type="button" role="tab" aria-selected="false" data-filter="favorite">Favoritos</button><button class="filter-chip" type="button" role="tab" aria-selected="false" data-filter="groups">Grupos <b>4</b></button></div>
+        </header>
+        <main class="chat-list" id="chatList" aria-live="polite"></main>
+        <button class="ai-button" id="aiButton" type="button" aria-label="Abrir Meta AI">✣</button><button class="new-chat-button" id="newChatButton" type="button" aria-label="Nuevo chat">＋</button>
+        <nav class="bottom-nav" aria-label="Navegación principal"><button class="bottom-item active" type="button"><span class="nav-symbol">▰<i>4</i></span><strong>Chats</strong></button><button class="bottom-item" type="button"><span class="nav-symbol">◉</span><strong>Novedades</strong></button><button class="bottom-item" type="button"><span class="nav-symbol">♧</span><strong>Comunidades</strong></button><button class="bottom-item" type="button"><span class="nav-symbol">⌕</span><strong>Llamadas</strong></button></nav>
+    </div>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="script.js?v=2026.08.26" defer></script>
+</body>
+</html>
